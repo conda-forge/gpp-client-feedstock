@@ -1,5 +1,5 @@
 {% set name = "gpp-client" %}
-{% set version = "26.11.2" %}
+{% set version = "26.12.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/gpp_client-{{ version }}.tar.gz
-  sha256: 39f8531215c13b8bbd45d580c60e6326fb397ee58ab147328b442c8f8309d351
+  sha256: 2aa7867d2745000f1be9a6bb991875876ff6bb7c9b8b8c3172296593c908c8d4
 
 build:
   entry_points:
